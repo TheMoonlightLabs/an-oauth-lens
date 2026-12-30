@@ -1,0 +1,7 @@
+name = "an-app-oauth-lens"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-oauth-lens.sorcora.com"
+custom_domain = true
